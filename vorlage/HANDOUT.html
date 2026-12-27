@@ -609,7 +609,7 @@
         <span class="ico">🗄️</span>
         <h4>Der Aktenschrank</h4>
         <span class="sub">Second Brain · dein Fachwissen</span>
-        <p>Deine Angebote, Abläufe, Vorlagen. Jede Aussage mit Quellverweis, nichts wird erfunden.</p>
+        <p>Deine Angebote, Abläufe, Vorlagen. Jede Aussage mit Quellverweis, nichts wird erfunden. Auf jeder Seite steht nur, was gerade gilt. Was ersetzt wurde, findest du im Logbuch <code>wissen/log.md</code>.</p>
       </div>
     </div>
   </div>
@@ -969,9 +969,9 @@
 <p>Diese Befehle brauchst du im Alltag. Die ausführliche Liste steht im Spicker unten.</p>
 <ul>
 <li><code>/interview</code> schärft dein Handbuch nach: Claude fragt nur nach dem, was noch fehlt.</li>
-<li><code>/verarbeiten</code> räumt den Eingangskorb ins Second Brain, etwa einmal pro Woche.</li>
+<li><code>/verarbeiten</code> räumt den Eingangskorb ins Second Brain, etwa einmal pro Woche. Einen Link, einen Text oder einen Gedanken kannst du direkt dahinter schreiben.</li>
 <li><code>/feierabend</code> schließt den Arbeitstag ab und macht ein Backup.</li>
-<li><code>/pruefung</code> prüft Second Brain und Gedächtnis auf Dubletten, tote Verweise und Veraltetes.</li>
+<li><code>/pruefung</code> prüft Second Brain und Gedächtnis auf Dubletten, tote Verweise und Veraltetes. Dazu schaut sie, ob sich dein letztes Backup öffnen lässt und ob Claude zu fünf Testfragen die richtige Seite findet.</li>
 </ul>
 <div class="callout">
 <p><strong>Die Prüfung läuft als Automation.</strong> Claude richtet sie am Ende der Session von selbst ein, als geplante Aufgabe <code>monatspruefung</code>. Sie startet am 1. jedes Monats um 10 Uhr und führt <code>/pruefung</code> aus. Du musst nichts tun. Zwei Dinge gelten: Die Aufgabe läuft nur, wenn die Claude-App offen und der Rechner wach ist. Hast du den Termin verpasst, holt die App ihn beim nächsten Start nach. Die Prüfung stellt dir dann eine Frage und wartet auf deine Antwort, du findest sie in der App auf der Seite <strong>Scheduled</strong>.</p>
@@ -1161,6 +1161,8 @@ Inhalte nimmst du aus meinem Second Brain und fragst nach, was fehlt. Zeig mir e
 <li><strong>Ein Auftrag nach dem anderen.</strong> Kurz, konkret, so wie du es einem Mitarbeiter sagen würdest.</li>
 <li><strong>Claude erledigt es, du klickst nur, wo es nicht anders geht.</strong> Das steht auch in deinem Handbuch.</li>
 <li><strong>Fakten erfindet Claude nicht.</strong> Fehlt etwas, fragt er dich. Neues Fachwissen legst du mit <code>/verarbeiten</code> ins Second Brain.</li>
+<li><strong>Preise und Termine stehen an einer Stelle.</strong> Ändert sich etwas, schreib <code>/verarbeiten Ab März kostet die Beratung 210 €</code>. Claude zeigt dir den alten und den neuen Satz, bevor er ihn ersetzt.</li>
+<li><strong>Eine Seite selbst schreiben.</strong> Sag „Diese Seite pflege ich selbst“. Dann formuliert Claude sie nicht mehr um und schreibt Neues darunter.</li>
 </ul>
 
 <h3>{{SPICKER_TITEL}}</h3>
@@ -1174,8 +1176,8 @@ Inhalte nimmst du aus meinem Second Brain und fragst nach, was fehlt. Zeig mir e
 <table>
 <tr><th>Befehl</th><th>Wofür</th><th>Wann</th></tr>
 <tr><td><code>/interview</code></td><td>Schärft dein Handbuch (CLAUDE.md) nach, Claude fragt nur nach Fehlendem.</td><td>Wenn sich bei dir etwas ändert</td></tr>
-<tr><td><code>/verarbeiten</code></td><td>Räumt den Eingangskorb ins Second Brain und überträgt Sachwissen aus Claudes Gedächtnis.</td><td>Etwa einmal pro Woche</td></tr>
-<tr><td><code>/pruefung</code></td><td>Gesundheitscheck für Second Brain und Gedächtnis.</td><td>Monatlich automatisch, bei Bedarf von Hand</td></tr>
+<tr><td><code>/verarbeiten</code></td><td>Räumt den Eingangskorb ins Second Brain und überträgt Sachwissen aus Claudes Gedächtnis. Nimmt auch einen Link oder einen Gedanken direkt an.</td><td>Etwa einmal pro Woche</td></tr>
+<tr><td><code>/pruefung</code></td><td>Gesundheitscheck für Second Brain, Gedächtnis und Backup.</td><td>Monatlich automatisch, bei Bedarf von Hand</td></tr>
 <tr><td><code>/feierabend</code></td><td>Tagesabschluss: legt Fertiges ab, fragt, was ins Second Brain gehört, macht ein Backup. Rund fünf Minuten.</td><td>Am Ende des Arbeitstags</td></tr>
 <tr><td><code>/clear</code></td><td>Neue, leere Unterhaltung. Handbuch und Second Brain bleiben erhalten.</td><td>Bei einem neuen Thema</td></tr>
 <tr><td><code>/memory</code></td><td>Zeigt, was sich Claude gemerkt hat.</td><td>Wenn du es wissen willst</td></tr>

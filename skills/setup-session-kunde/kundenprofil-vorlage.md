@@ -6,7 +6,7 @@
 
 - Datum, Uhrzeit, Dauer:
 - Raum (Zoom, Teams, vor Ort), Link:
-- Weg zu Viktor (direkt, Empfehlung, über Julia oder einen anderen Partner):
+- Weg zu Viktor (direkt, Empfehlung, über eine Partnerin oder einen Partner):
 
 ## Person und Arbeit
 

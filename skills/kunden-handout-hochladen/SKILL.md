@@ -1,13 +1,13 @@
 ---
 name: kunden-handout-hochladen
-description: Baut den Leitfaden (das Handout) zur Setup-Session eines Kunden aus der einzigen zentralen Vorlage (Zeitstrahl, Inhaltsverzeichnis, Fassung VS Code oder Claude-App) und veröffentlicht ihn auf lehrconsult.de/<vorname>/ mit Passwort, . Trigger "Handout für [Kunde] bauen", "Leitfaden für [Kunde]", "Handout für [Kunde] hochladen", "Handout auf lehrconsult", ""Kunden-Handout online stellen", "Seite für die Setup-Session veröffentlichen", "Zeitstrahl ins Handout". Nicht für Landingpages (landingpage-viktor), nicht für die Setup-Datei allein (setup-session-kunde), nicht für Anleitungen ohne Setup (kundenanleitung).
+description: Baut den Leitfaden (das Handout) zur Setup-Session eines Kunden aus der einzigen zentralen Vorlage (Zeitstrahl, Inhaltsverzeichnis, Fassung VS Code oder Claude-App) und veröffentlicht ihn auf lehrconsult.de/<vorname>/ mit Passwort. Trigger "Handout für [Kunde] bauen", "Leitfaden für [Kunde]", "Handout für [Kunde] hochladen", "Handout auf lehrconsult", ""Kunden-Handout online stellen", "Seite für die Setup-Session veröffentlichen", "Zeitstrahl ins Handout". Nicht für Landingpages (landingpage-viktor), nicht für die Setup-Datei allein (setup-session-kunde), nicht für Anleitungen ohne Setup (kundenanleitung).
 ---
 
 # Leitfaden bauen und hochladen
 
-Seit 29.10.2026 gibt es **eine** Handout-Vorlage (Single Source of Truth). Der Leitfaden begleitet die Setup-Session, liegt auf `lehrconsult.de/<vorname>/` hinter einem Passwort-Gate im Browser und trägt `noindex`. Oben steht der Zeitstrahl „Ablauf“ , links das Inhaltsverzeichnis, am Ende der Spicker.
+Seit 29.10.2026 gibt es **eine** Handout-Vorlage (Single Source of Truth). Der Leitfaden begleitet die Setup-Session, liegt auf `lehrconsult.de/<vorname>/` hinter einem Passwort-Gate im Browser und trägt `noindex`. Oben steht der Zeitstrahl „Ablauf“, links das Inhaltsverzeichnis, am Ende der Spicker.
 
-**Vorlage und Bauskript** (Pfade relativ zu `/Users/viktorlehr/Library/CloudStorage/OneDrive-TheNomadSpirit/Second Brain/1. LEHRCONSULT/`):
+**Vorlage und Bauskript** (Pfade relativ zu `<WORKSPACE>/`):
 
 | Datei | Zweck |
 |---|---|
@@ -34,7 +34,7 @@ Eine Verbesserung am Handout gehört **in die Vorlage** (mit Nachtrag in `LIESMI
 ## Bauen
 
 ```bash
-V="/Users/viktorlehr/Library/CloudStorage/OneDrive-TheNomadSpirit/Second Brain/1. LEHRCONSULT/03-resources/templates/setup-second-brain-kunde"
+V="<WORKSPACE>/03-resources/templates/setup-second-brain-kunde"
 python3 "$V/handout-bauen.py" --tool app --vorname <vorname> --kunde "<Anzeigename>" \
   --termin TT.MM.JJJJ --start HH:MM \
   --set VORWISSEN_HANDBUCH="..." --set SPICKER_TITEL="..." --set SPICKER_BEISPIELSATZ="..." \
@@ -80,4 +80,4 @@ Fassung `code`: Ordner `bilder/` mit hochladen (`lehrconsult.de/<vorname>/bilder
 
 ## Spiegel auf GitHub
 
-Vorlage, Bauskript und Skills spiegeln im privaten Repo `viktor-lab-026/setup-second-brain-kunde`. Die Quelle der Wahrheit bleibt der Workspace-Ordner. Ins Repo kommen nur `SETUP.md`, `HANDOUT.html`, `handout-bauen.py`, `LIESMICH.md`, `bilder/` und die Skills, nie Lead-Ordner, Kundenhandouts, Passwörter oder Zugangsdaten. Pushen nur nach Freigabe.
+Vorlage, Bauskript und Skills spiegeln im öffentlichen Repo `viktor-lab-026/setup-second-brain-kunde`. Die Quelle der Wahrheit bleibt der Workspace-Ordner. Ins Repo kommen nur `SETUP.md`, `HANDOUT.html`, `handout-bauen.py`, `wiki-pruefen-kunde.py`, `skript-einbauen.py`, eine gekürzte `LIESMICH.md`, `bilder/` und die Skills, nie Lead-Ordner, Kundenhandouts, Passwörter oder Zugangsdaten. Pushen nur nach Freigabe.
